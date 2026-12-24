@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="피싱굿즈랩">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="피싱굿즈랩 공식 스토어 | 나만의 기록, 나만의 트로피.">
-<meta property="og:description" content="토종 붕어 월척 기록 인증 30·35·40·45 OVER · 50 MASTER 금속 핀 뱃지, 자수 패치, 벨벳 케이스·명예의 전당 액자, 아크릴 키링·코듀라 네임택·웨빙 스트랩.">
+<meta property="og:description" content="붕어 월척 기록 인증 30·35·40·45 OVER · 50 MASTER 금속 핀 뱃지·자수 패치, 배스 낚시 배스 런커(LUNKER 50+ UP) 5종, 원목 붕어 계측자 3종, 벨벳 케이스·명예의 전당 액자·FGL 방수 하드 케이스, 아크릴 키링·코듀라 네임택·웨빙 스트랩.">
 <meta property="og:url" content="https://worbs81.github.io/fishinggoodslab/">
 <meta property="og:image" content="https://worbs81.github.io/fishinggoodslab/assets/badge-lineup.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
 <title>피싱굿즈랩 공식 스토어</title>
-<meta name="description" content="피싱굿즈랩(FGL) 공식 브랜드 스토어 — 토종 붕어 월척 기록 인증 30·35·40·45 OVER · 50 MASTER 금속 핀 뱃지, 자수 패치, 벨벳 케이스·명예의 전당 액자, 아크릴 키링·코듀라 네임택·웨빙 스트랩.">
+<meta name="description" content="피싱굿즈랩(FGL) 공식 브랜드 스토어 — 붕어 월척 기록 인증 30~50 MASTER 금속 핀 뱃지·자수 패치, 배스 낚시 배스 런커(LUNKER 50+ UP) 5종, 원목 붕어 계측자 3종, 벨벳 케이스·명예의 전당 액자·FGL 방수 하드 케이스, 아크릴 키링·코듀라 네임택·웨빙 스트랩.">
 <style>
 /*
   Look exploration (own-look):
@@ -471,6 +471,14 @@
     border-color: transparent;
     box-shadow: 0 6px 18px rgba(212, 175, 55, .22);
   }
+  .chip.chip-bass { border-color: rgba(64, 145, 108, .42); color: #BFE8D2; }
+  .chip.chip-bass:hover { color: #E4F5EA; border-color: rgba(64, 145, 108, .7); }
+  .chip.chip-bass.active {
+    background: linear-gradient(135deg, #2E7D5B, #1C523D);
+    color: #F7F2E6;
+    border-color: transparent;
+    box-shadow: 0 6px 18px rgba(46, 125, 91, .3);
+  }
 
   /* ---------- Product spaces & grid ---------- */
   .product-spaces {
@@ -489,6 +497,10 @@
   @media (min-width: 640px) {
     .cat-space { padding: 22px 20px 20px; }
   }
+  .cat-space-bass {
+    border-color: rgba(64, 145, 108, .32);
+    background: linear-gradient(180deg, rgba(17, 34, 27, .52) 0%, rgba(11, 12, 14, .45) 100%);
+  }
   .cat-space-head {
     display: flex;
     align-items: baseline;
@@ -502,7 +514,8 @@
   .cat-space-title {
     display: flex;
     align-items: baseline;
-    gap: 10px;
+    flex-wrap: wrap;
+    gap: 4px 10px;
     margin: 0;
     font-family: Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
     font-size: clamp(17px, 3.6vw, 21px);
@@ -522,6 +535,24 @@
     font-size: 12.5px;
     color: var(--muted);
     word-break: keep-all;
+  }
+  .cat-space-line {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    color: var(--gold-soft);
+    border: 1px solid var(--line);
+    background: rgba(212, 175, 55, .08);
+    white-space: nowrap;
+  }
+  .cat-space-line.bass {
+    color: #BFE8D2;
+    border-color: rgba(64, 145, 108, .5);
+    background: rgba(46, 125, 91, .18);
   }
   .product-grid {
     display: grid;
@@ -569,6 +600,8 @@
     transition: transform .5s cubic-bezier(.2, .7, .2, 1);
   }
   .p-card:hover .p-media img { transform: scale(1.045); }
+  .p-card.wide .p-media { aspect-ratio: 16 / 9; }
+  .p-card.wide .p-media img { object-fit: cover; }
   .p-tag {
     position: absolute;
     top: 10px;
@@ -926,7 +959,9 @@
     border: 1px solid var(--line-soft);
     background: radial-gradient(circle at 50% 40%, #1B1E24, #0B0C0E 78%);
   }
+  .pm-main.wide { aspect-ratio: 16 / 9; }
   .pm-main img { width: 100%; height: 100%; object-fit: contain; }
+  .pm-main.wide img { object-fit: cover; }
   .pm-thumbs { display: flex; gap: 8px; margin-top: 8px; }
   .pm-thumb {
     width: 58px;
@@ -1405,11 +1440,29 @@
     box-shadow: 0 14px 32px rgba(0, 0, 0, .48);
   }
   .home-cat-media {
+    position: relative;
     aspect-ratio: 16 / 9;
     width: 100%;
     background: #0D0E11;
     overflow: hidden;
   }
+  .home-cat-line {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 1;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    color: var(--gold-soft);
+    background: rgba(11, 12, 14, .8);
+    border: 1px solid var(--line);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+  .home-cat-line.bass { color: #BFE8D2; border-color: rgba(64, 145, 108, .55); }
   .home-cat-media img { width: 100%; height: 100%; object-fit: cover; }
   .home-cat-cap {
     display: flex;
@@ -1457,7 +1510,8 @@
       </span>
     </a>
     <nav class="head-nav" aria-label="주요 메뉴">
-      <button type="button" data-view="badge">컬렉션</button>
+      <button type="button" data-view="badge">붕어 컬렉션</button>
+      <button type="button" data-view="lunker">배스 낚시</button>
       <button type="button" data-view="oem">맞춤 제작</button>
     </nav>
     <button class="cart-btn" id="openCart" type="button" aria-label="장바구니 열기">
@@ -1471,10 +1525,11 @@
 <div class="view-bar-wrap">
   <div class="view-bar" id="filterBar" role="tablist" aria-label="스토어 화면 전환">
     <button type="button" class="chip active" role="tab" aria-selected="true" data-cat="home">홈</button>
-    <button type="button" class="chip" role="tab" aria-selected="false" data-cat="badge">마스터 뱃지</button>
-    <button type="button" class="chip" role="tab" aria-selected="false" data-cat="patch">자수 패치</button>
-    <button type="button" class="chip" role="tab" aria-selected="false" data-cat="set">케이스·액자</button>
-    <button type="button" class="chip" role="tab" aria-selected="false" data-cat="acc">키링·네임택·스트랩</button>
+    <button type="button" class="chip" role="tab" aria-selected="false" data-cat="badge">붕어 마스터 뱃지</button>
+    <button type="button" class="chip" role="tab" aria-selected="false" data-cat="patch">붕어 자수 패치</button>
+    <button type="button" class="chip chip-bass" role="tab" aria-selected="false" data-cat="lunker">배스 낚시</button>
+    <button type="button" class="chip" role="tab" aria-selected="false" data-cat="gear">계측자·기어</button>
+    <button type="button" class="chip" role="tab" aria-selected="false" data-cat="case">케이스·액자</button>
     <button type="button" class="chip" role="tab" aria-selected="false" data-cat="oem">맞춤 제작</button>
   </div>
 </div>
@@ -1485,14 +1540,14 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="hero-kicker">토종 붕어 월척 기록 인증 라인 · FGL</p>
+          <p class="hero-kicker">붕어 월척 · 배스 런커 기록 인증 라인 · FGL</p>
           <h1>나만의 기록,<br>나만의 <span class="gold-grad">트로피</span>.</h1>
           <p class="hero-lead">
-            30 · 35 · 40 · 45 OVER 그리고 50 MASTER.
+            붕어 월척 30 · 35 · 40 · 45 OVER 그리고 50 MASTER, 배스 낚시 배스 런커 50+ UP, 원목 붕어 계측자까지.
             원하는 카테고리를 누르면 스크롤 없이 바로 상품 화면으로 이동합니다.
           </p>
           <div class="hero-actions">
-            <button type="button" class="btn btn-gold" data-view="badge">마스터 뱃지 보기</button>
+            <button type="button" class="btn btn-gold" data-view="badge">붕어 마스터 뱃지 보기</button>
             <button type="button" class="btn btn-outline" data-view="oem">동호회 맞춤 제작</button>
           </div>
         </div>
@@ -1503,8 +1558,8 @@
         </div>
       </div>
       <ul class="wrap hero-facts">
-        <li><b>5등급 기록 인증</b><span>30 · 35 · 40 · 45 OVER + 50 MASTER</span></li>
-        <li><b>SUS304 하드웨어</b><span>웨빙 스트랩·네임택 스위블 후크</span></li>
+        <li><b>기록 인증 2라인</b><span>붕어 월척 30~50 MASTER · 배스 런커 50+ UP</span></li>
+        <li><b>원목 붕어 계측자</b><span>월넛 0~50cm · 스텐 자 매립형 · 닉네임 각인</span></li>
         <li><b>맞춤 제작</b><span>동호회·유튜버 20~100개 단위</span></li>
       </ul>
     </section>
@@ -1517,41 +1572,51 @@
         </div>
         <div class="home-cats">
           <button type="button" class="home-cat-card" data-view="badge">
-            <span class="home-cat-media"><img src="assets/badge-lineup.jpg" alt="마스터 금속 핀 뱃지 5종" width="1000" height="475"></span>
+            <span class="home-cat-media"><span class="home-cat-line">붕어 월척</span><img src="assets/badge-lineup.jpg" alt="붕어 마스터 금속 핀 뱃지 5종" width="1000" height="475"></span>
             <span class="home-cat-cap">
               <span>
-                <h3><span class="home-cat-no">01</span>마스터 금속 핀 뱃지 5종</h3>
+                <h3><span class="home-cat-no">01</span>붕어 마스터 금속 핀 뱃지 5종</h3>
                 <span class="sub">30~50 MASTER · 30mm · 12,900원~</span>
               </span>
               <span class="lineup-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </span>
           </button>
           <button type="button" class="home-cat-card" data-view="patch">
-            <span class="home-cat-media"><img src="assets/patch-lineup.jpg" alt="마스터 자수 벨크로 패치 5종" width="1000" height="475"></span>
+            <span class="home-cat-media"><span class="home-cat-line">붕어 월척</span><img src="assets/patch-lineup.jpg" alt="붕어 마스터 자수 벨크로 패치 5종" width="1000" height="475"></span>
             <span class="home-cat-cap">
               <span>
-                <h3><span class="home-cat-no">02</span>마스터 자수 벨크로 패치 5종</h3>
+                <h3><span class="home-cat-no">02</span>붕어 마스터 자수 벨크로 패치 5종</h3>
                 <span class="sub">75~80mm · 8자 자수 · 9,900원~</span>
               </span>
               <span class="lineup-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </span>
           </button>
-          <button type="button" class="home-cat-card" data-view="set">
-            <span class="home-cat-media"><img src="assets/set-frame.jpg" alt="벨벳 케이스 및 명예의 전당 액자" width="1000" height="562"></span>
+          <button type="button" class="home-cat-card" data-view="lunker">
+            <span class="home-cat-media"><span class="home-cat-line bass">배스 낚시</span><img src="assets/lunker-badge.jpg" alt="배스 런커 3D 방패 금속 뱃지" width="900" height="900"></span>
             <span class="home-cat-cap">
               <span>
-                <h3><span class="home-cat-no">03</span>케이스 · 명예의 전당 액자</h3>
-                <span class="sub">뱃지 5종 풀세트 · 79,000원~</span>
+                <h3><span class="home-cat-no">03</span>배스 낚시 · 배스 런커 5종</h3>
+                <span class="sub">LUNKER 50+ UP · 뱃지·패치·키링 · 11,900원~</span>
               </span>
               <span class="lineup-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </span>
           </button>
-          <button type="button" class="home-cat-card" data-view="acc">
-            <span class="home-cat-media"><img src="assets/keyring.jpg" alt="택티컬 아크릴 키링 · 네임택 · 스트랩" width="1000" height="562"></span>
+          <button type="button" class="home-cat-card" data-view="gear">
+            <span class="home-cat-media"><span class="home-cat-line">붕어 월척</span><img src="assets/ruler-fgl-kr.jpg" alt="원목 붕어 계측자 스텐 자 매립형" width="1200" height="675"></span>
             <span class="home-cat-cap">
               <span>
-                <h3><span class="home-cat-no">04</span>키링 · 네임택 · 웨빙 스트랩</h3>
-                <span class="sub">커스텀 각인·자수 · 12,900원~</span>
+                <h3><span class="home-cat-no">04</span>원목 붕어 계측자 · 택티컬 기어</h3>
+                <span class="sub">계측자 3종 39,000원~ · 키링·네임택 12,900원~</span>
+              </span>
+              <span class="lineup-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </span>
+          </button>
+          <button type="button" class="home-cat-card" data-view="case">
+            <span class="home-cat-media"><img src="assets/set-frame.jpg" alt="벨벳 케이스 · 명예의 전당 액자 · 방수 하드 케이스" width="1000" height="562"></span>
+            <span class="home-cat-cap">
+              <span>
+                <h3><span class="home-cat-no">05</span>케이스 · 명예의 전당 액자 · 방수 케이스</h3>
+                <span class="sub">뱃지 5종 풀세트 · FGL 방수 하드 케이스 · 12,900원~</span>
               </span>
               <span class="lineup-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </span>
@@ -1576,7 +1641,7 @@
       <div class="oem-card">
         <div class="section-head">
           <h2>동호회 · 유튜버 맞춤 제작</h2>
-          <p>동호회 정모·시조회 단체 굿즈, 유튜브 채널의 등급 패치와 로고 뱃지를 20~100개 단위로 맞춤 제작합니다. 로고·등급명·닉네임을 한 번에 정리해 드립니다.</p>
+          <p>동호회 정모·시조회 단체 굿즈, 배스 동호회 런커 뱃지·패치, 유튜브 채널의 등급 패치와 로고 뱃지, 닉네임 각인 원목 계측자까지 20~100개 단위로 맞춤 제작합니다. 로고·등급명·닉네임을 한 번에 정리해 드립니다.</p>
         </div>
         <ol class="oem-steps">
           <li class="step-card">
@@ -1604,6 +1669,9 @@
         <ul class="oem-list" aria-label="맞춤 제작 가능 품목">
           <li>금속 핀 뱃지</li>
           <li>자수 벨크로 패치</li>
+          <li>배스 런커 뱃지 · 패치</li>
+          <li>원목 붕어 계측자 각인</li>
+          <li>방수 하드 케이스</li>
           <li>닉네임 웨빙 스트랩</li>
           <li>커스텀 아크릴 키링</li>
           <li>코듀라 네임택</li>
@@ -1634,7 +1702,7 @@
             <span class="brand-en">FISHING GOODS LAB</span>
           </span>
         </div>
-        <p class="foot-tag">토종 붕어 월척 기록을 인증하는 5단계 프리미엄 낚시 굿즈 브랜드. 금속 핀 뱃지 · 자수 패치 · 택티컬 키링 · 코듀라 네임택 · 웨빙 스트랩.</p>
+        <p class="foot-tag">붕어 월척과 배스 런커 기록을 인증하는 프리미엄 낚시 굿즈 브랜드. 금속 핀 뱃지 · 자수 패치 · 배스 런커 · 원목 계측자 · 방수 케이스 · 택티컬 키링 · 코듀라 네임택 · 웨빙 스트랩.</p>
         <div class="foot-contact">
           <a href="tel:010-7301-8179">전화 주문 · 010-7301-8179</a>
           <a href="https://blog.naver.com/fg-lab" target="_blank" rel="noopener">네이버 블로그 · blog.naver.com/fg-lab</a>
@@ -1874,7 +1942,7 @@
       ]
     },
     velvet: {
-      cat: 'set',
+      cat: 'case', space: 'case',
       catName: '케이스 · 액자',
       name: 'FGL 벨벳 컬렉터 케이스 풀세트',
       desc: '30 OVER부터 50 MASTER까지 금속 핀 뱃지 5종이 블랙 벨벳 케이스에 정렬된 컬렉터 세트. 월척을 모두 이루었을 때 꺼내 보여 주는 케이스입니다.',
@@ -1891,7 +1959,7 @@
       ]
     },
     frame: {
-      cat: 'set',
+      cat: 'case', space: 'case',
       catName: '케이스 · 액자',
       name: '명예의 전당 액자 풀세트',
       desc: '월척 기록 5등급 뱃지를 블랙 프레임에 전시하는 디스플레이 세트. 서재, 매장, 동호회 라운지에 걸어 두는 컬렉션입니다.',
@@ -1908,8 +1976,8 @@
       ]
     },
     keyring: {
-      cat: 'acc',
-      catName: '키링 · 네임택 · 스트랩',
+      cat: 'gear', space: 'gear-acc',
+      catName: '계측자 · 기어',
       name: '택티컬 아크릴 커스텀 키링',
       desc: '무광 블랙 아크릴 + 골드 미러 2중 레이어. 실측 cm/mm 눈금, 카라비너 · 파라코드, FGL 팔각 로고. 넓은 자리에 고객 닉네임을 각인합니다.',
       bullets: [
@@ -1927,8 +1995,8 @@
       ]
     },
     nametag: {
-      cat: 'acc',
-      catName: '키링 · 네임택 · 스트랩',
+      cat: 'gear', space: 'gear-acc',
+      catName: '계측자 · 기어',
       name: '블랙 코듀라 가방 네임택',
       desc: '고밀도 블랙 코듀라 25mm 원단에 FGL 팔각 로고와 ‘피싱굿즈랩’ 골드 자수. 물 · 바닷물 · 스크래치에 강한 방수 · 내마모 네임택입니다.',
       bullets: [
@@ -1946,8 +2014,8 @@
       ]
     },
     strap: {
-      cat: 'acc',
-      catName: '키링 · 네임택 · 스트랩',
+      cat: 'gear', space: 'gear-acc',
+      catName: '계측자 · 기어',
       name: '코듀라 웨빙 스트랩 (SUS304 후크)',
       desc: '고밀도 코듀라 25mm 웨빙에 탈부착 닉네임 벨크로 패치, 스테인리스 304 스위블 후크를 더한 택티컬 스트랩. 해수 · 염분 부식에 강합니다.',
       bullets: [
@@ -1963,20 +2031,184 @@
         { key: 'black', label: '무광 블랙 PVD', sub: '민물 · 담수용', price: 19900, img: 'assets/strap.jpg' },
         { key: 'silver', label: '브러시드 실버', sub: '바다 · 해수용 SUS304', price: 19900, img: 'assets/strap.jpg' }
       ]
+    },
+    lunker3d: {
+      cat: 'lunker', space: 'lunker', catName: '배스 낚시',
+      name: '배스 런커 3D 방패 금속 핀 뱃지',
+      desc: '배스 낚시 기록 인증 ‘LUNKER · 50+ UP’ 3D 입체 금속 핀 뱃지. 딥그린 에나멜 바탕에 배스 비늘과 아가미를 입체 조각으로 살리고, 샴페인 골드 테두리와 레드 리본으로 마감했습니다.',
+      bullets: [
+        '32~35mm 방패형 · 3D 조각 금형 · 딥그린 에나멜 3색',
+        'LUNKER · 50+ UP · FGL 각인',
+        '모자 · 조끼 · 태클박스에 고정',
+        '제작 콘셉트 목업 — 실제 양산품의 색·질감은 달라질 수 있습니다'
+      ],
+      optionLabel: '마감 선택',
+      extra: [],
+      custom: null,
+      options: [
+        { key: 'std', label: '3D 입체 금형', sub: '샴페인 골드 · 딥그린 에나멜 · 레드 리본', price: 19900, img: 'assets/lunker-badge.jpg' }
+      ]
+    },
+    lunker2d: {
+      cat: 'lunker', space: 'lunker', catName: '배스 낚시',
+      name: '배스 런커 2D 에나멜 금속 핀 뱃지',
+      desc: '평면 2D 금형에 딥그린 에나멜을 채운 배스 런커 금속 핀 뱃지. 또렷한 골드 라인과 매끈한 표면으로 30~35mm 실물에서 글씨 판독성이 가장 좋습니다.',
+      bullets: [
+        '32~35mm 방패형 · 2D 평면 금형 · 딥그린 에나멜',
+        'LUNKER · 50+ UP · FGL 골드 라인',
+        '3D 모델보다 합리적인 가격의 양산 · 가성비 모델',
+        '제작 콘셉트 목업 — 실제 양산품의 색·질감은 달라질 수 있습니다'
+      ],
+      optionLabel: '마감 선택',
+      extra: [],
+      custom: null,
+      options: [
+        { key: 'std', label: '2D 평면 금형', sub: '샴페인 골드 · 딥그린 에나멜 · 레드 리본', price: 14900, img: 'assets/lunker-2d-badge.jpg' }
+      ]
+    },
+    lunkerpatch: {
+      cat: 'lunker', space: 'lunker', catName: '배스 낚시',
+      name: '배스 런커 방패형 자수 패치',
+      desc: '80mm 방패형 벨크로 자수 패치. 골드 테두리 오버로크 안쪽에 딥그린 배스와 LUNKER · 50+ UP · FGL을 고밀도 자수로 새겼습니다.',
+      bullets: [
+        '80mm 방패형 · 고밀도 자수 · 벨크로(찍찍이) 마감',
+        '모자 · 가방 · 조끼에 탈부착',
+        '소량 제작에 유리한 초기 테스트 추천 모델',
+        '제작 콘셉트 목업 — 실제 양산품의 색·질감은 달라질 수 있습니다'
+      ],
+      optionLabel: '타입 선택',
+      extra: [],
+      custom: null,
+      options: [
+        { key: 'std', label: '방패형 80mm', sub: '블랙 원단 · 골드 테두리 · 딥그린 배스 자수', price: 12900, img: 'assets/lunker-patch.jpg' }
+      ]
+    },
+    lunkerpatchr: {
+      cat: 'lunker', space: 'lunker', catName: '배스 낚시',
+      name: '배스 런커 원형 자수 패치',
+      desc: '80mm 원형 자수 패치. 각이 없어 테두리 오버로크 마감이 깔끔하고, 모자 앞판이나 낚시 조끼·가방 어디에 붙여도 잘 어울립니다.',
+      bullets: [
+        '80mm 원형 · 고밀도 자수 · 벨크로(찍찍이) 마감',
+        '모자 앞판 · 조끼 · 가방에 탈부착',
+        '원형 테두리 오버로크 마감',
+        '제작 콘셉트 목업 — 실제 양산품의 색·질감은 달라질 수 있습니다'
+      ],
+      optionLabel: '타입 선택',
+      extra: [],
+      custom: null,
+      options: [
+        { key: 'std', label: '원형 80mm', sub: '블랙 원단 · 골드 테두리 · 딥그린 배스 자수', price: 11900, img: 'assets/lunker-patch-round.jpg' }
+      ]
+    },
+    lunkerkey: {
+      cat: 'lunker', space: 'lunker', catName: '배스 낚시',
+      name: '배스 런커 택티컬 아크릴 키링',
+      desc: '무광 블랙 3T 아크릴 바탕 위에 골드 미러 2T 아크릴을 레이저로 따서 올린 방패형 키링. LUNKER · 50+ UP · FGL 각인과 블랙 메탈 키링 링으로 마감했습니다.',
+      bullets: [
+        '무광 블랙 3T + 골드 미러 2T 2중 레이어',
+        '방패형 · 블랙 메탈 키링 링',
+        '뒷면 닉네임 각인 선택',
+        '제작 콘셉트 목업 — 실제 양산품의 색·질감은 달라질 수 있습니다'
+      ],
+      optionLabel: '구성 선택',
+      extra: [],
+      custom: { label: '뒷면 닉네임 각인', max: 8, placeholder: '예: 배스헌터 (최대 8자)', hint: '선택 입력 — 미입력 시 기본 각인으로 제작' },
+      options: [
+        { key: 'std', label: '기본 구성', sub: '블랙 아크릴 + 골드 미러 · 키링 링', price: 12900, img: 'assets/lunker-acrylic.jpg' }
+      ]
+    },
+    rulerflat: {
+      cat: 'gear', space: 'ruler', catName: '계측자 · 기어', wide: true,
+      name: '원목 붕어 계측자 · 일체형',
+      desc: '월넛 원목을 붕어 모양으로 잘라 0~50cm 눈금과 비늘·지느러미를 레이저로 음각한 일체형 계측자. 경첩이 없어 단단하고, 0cm 입 받침대에 입을 맞대고 정확하게 잽니다.',
+      bullets: [
+        '월넛 원목 일체형 · 0~50cm 음각 눈금',
+        '0cm 입 받침대 · 비늘·지느러미·FGL 팔각 로고 음각',
+        '물가 사용을 위한 방수 바니시 · 우드오일 마감',
+        '닉네임 각인 선택 · 제작 콘셉트 목업(색·질감은 양산품과 다를 수 있음)'
+      ],
+      optionLabel: '타입 선택',
+      extra: [],
+      custom: { label: '닉네임 각인', max: 8, placeholder: '예: 붕어신선 (최대 8자)', hint: '선택 입력 — 미입력 시 기본 각인으로 제작' },
+      options: [
+        { key: 'std', label: '일체형 0~50cm', sub: '월넛 원목 · 음각 눈금 · FGL 로고', price: 39000, img: 'assets/ruler-flat.jpg' }
+      ]
+    },
+    rulerhinged: {
+      cat: 'gear', space: 'ruler', catName: '계측자 · 기어', wide: true,
+      name: '원목 붕어 계측자 · 반접이식',
+      desc: '황동 경첩 2개로 반으로 접히는 2단 반접이식 월넛 원목 계측자. 가방에 쏙 들어가 이동이 편하고, 펴면 0~50cm 눈금이 이어집니다.',
+      bullets: [
+        '월넛 원목 반접이식 · 황동 경첩 2개',
+        '0~50cm 음각 눈금 · 0cm 입 받침대',
+        'FGL 팔각 로고 · 붕어 라인 음각',
+        '닉네임 각인 선택 · 제작 콘셉트 목업(색·질감은 양산품과 다를 수 있음)'
+      ],
+      optionLabel: '타입 선택',
+      extra: [],
+      custom: { label: '닉네임 각인', max: 8, placeholder: '예: 붕어신선 (최대 8자)', hint: '선택 입력 — 미입력 시 기본 각인으로 제작' },
+      options: [
+        { key: 'std', label: '반접이식 (2단)', sub: '월넛 원목 · 황동 경첩 · 0~50cm', price: 49000, img: 'assets/ruler-hinged.jpg' }
+      ]
+    },
+    rulersteel: {
+      cat: 'gear', space: 'ruler', catName: '계측자 · 기어', wide: true,
+      name: '원목 붕어 계측자 · 스텐 자 매립형 (FGL 에디션)',
+      desc: '기성 50cm 스테인리스 자를 월넛 원목 붕어 몸통에 매립한 피싱굿즈랩 에디션. 0cm 입 받침대, 30.3 월척·40·45·50 마커, 30~40cm 위쪽의 ‘피싱굿즈랩’ 한글 각인, 황동 닉네임 명판까지 들어갑니다.',
+      bullets: [
+        '기성 50cm 스텐 자 매립 — 오차 걱정 없는 눈금',
+        '0cm 입 받침대 · 30.3 월척 · 40 · 45 · 50 마커',
+        '피싱굿즈랩 한글 각인 · 비늘 음각 · 황동 닉네임 명판',
+        '제작 콘셉트 목업 — 실제 양산품의 색·질감은 달라질 수 있습니다'
+      ],
+      optionLabel: '타입 선택',
+      extra: [],
+      custom: { label: '황동 명판 닉네임 각인', max: 8, placeholder: '예: 붕어신선 (최대 8자)', hint: '황동 명판에 각인 — 미입력 시 FGL 기본 명판' },
+      options: [
+        { key: 'std', label: 'FGL 에디션', sub: '스텐 자 50cm 매립 · 황동 명판 · 한글 각인', price: 54000, img: 'assets/ruler-fgl-kr.jpg' }
+      ]
+    },
+    waterproof: {
+      cat: 'case', space: 'case', catName: '케이스 · 액자',
+      name: 'FGL 골드 명판 방수 하드 케이스',
+      desc: '무광 블랙 방수 하드 케이스 전면에 FGL 브러시드 골드 팔각 명판(FISHING GOODS LAB)을 얹은 태클 케이스. 측면 클립 락과 손목 스트랩으로 휴대하며, 소품과 휴대품을 물과 먼지로부터 지킵니다.',
+      bullets: [
+        '무광 블랙 방수 하드 케이스 · 측면 클립 락',
+        'FGL 브러시드 골드 팔각 명판 (FISHING GOODS LAB)',
+        '손목 스트랩 포함 · 태클박스·가방에 매달아 휴대',
+        '제작 콘셉트 목업 — 실제 양산품의 색·질감은 달라질 수 있습니다'
+      ],
+      optionLabel: '구성 선택',
+      extra: [],
+      custom: null,
+      options: [
+        { key: 'std', label: '기본 구성', sub: '무광 블랙 · FGL 골드 명판 · 손목 스트랩', price: 12900, img: 'assets/case-waterproof.jpg' }
+      ]
     }
   };
 
   var CARD_ORDER = [
     ['badge', '30'], ['badge', '35'], ['badge', '40'], ['badge', '45'], ['badge', '50'],
     ['patch', '30'], ['patch', '35'], ['patch', '40'], ['patch', '45'], ['patch', '50'],
-    ['velvet', 'full'], ['frame', 'full'],
-    ['keyring', 'front'], ['nametag', 'hook'], ['strap', 'black']
+    ['lunker3d', 'std'], ['lunker2d', 'std'], ['lunkerpatch', 'std'], ['lunkerpatchr', 'std'], ['lunkerkey', 'std'],
+    ['rulerflat', 'std'], ['rulerhinged', 'std'], ['rulersteel', 'std'],
+    ['keyring', 'front'], ['nametag', 'hook'], ['strap', 'black'],
+    ['velvet', 'full'], ['frame', 'full'], ['waterproof', 'std']
   ];
   var CARD_TAGS = {
     'badge|50': '한정',
     'patch|50': '한정',
+    'lunker3d|std': '3D',
+    'lunker2d|std': '2D',
+    'lunkerpatch|std': '방패형',
+    'lunkerpatchr|std': '원형',
+    'lunkerkey|std': '아크릴',
+    'rulerflat|std': '일체형',
+    'rulerhinged|std': '경첩',
+    'rulersteel|std': '스텐 자',
     'velvet|full': '풀세트',
     'frame|full': '컬렉션',
+    'waterproof|std': '방수',
     'keyring|front': '커스텀',
     'nametag|hook': '커스텀',
     'strap|black': 'SUS304'
@@ -2034,21 +2266,29 @@
 
   /* ---------- Grid & View Switching ---------- */
   var CAT_SPACES = [
-    { cat: 'badge', no: '01', title: '마스터 금속 핀 뱃지', sub: '30mm · 등급별 도금 마감 · 모자·조끼·태클박스 장착' },
-    { cat: 'patch', no: '02', title: '마스터 자수 벨크로 패치', sub: '75~80mm · 닉네임 8자 커스텀 자수 · 가방·조끼 탈부착' },
-    { cat: 'set',   no: '03', title: '컬렉터 케이스 · 명예의 전당 액자', sub: '30~50 MASTER 5종 풀세트 · 선물 및 전시용' },
-    { cat: 'acc',   no: '04', title: '택티컬 키링 · 네임택 · 웨빙 스트랩', sub: '커스텀 각인·자수 & SUS304 스테인리스 하드웨어' }
+    { key: 'badge', cat: 'badge', no: '01', title: '붕어 마스터 금속 핀 뱃지', line: '붕어 월척', sub: '붕어 월척 기록 인증 30~50 MASTER · 30mm 금속 핀 뱃지' },
+    { key: 'patch', cat: 'patch', no: '02', title: '붕어 마스터 자수 벨크로 패치', line: '붕어 월척', sub: '붕어 월척 기록 인증 30~50 MASTER · 75~80mm 자수 패치 · 닉네임 8자 커스텀' },
+    { key: 'lunker', cat: 'lunker', no: '03', title: '배스 낚시 · 배스 런커 (LUNKER 50+ UP)', line: '배스 낚시', bass: true, sub: '배스 50+ UP 기록 인증 · 3D·2D 금속 뱃지 / 방패형·원형 자수 패치 / 아크릴 키링' },
+    { key: 'ruler', cat: 'gear', no: '04', title: '원목 붕어 계측자', line: '붕어 월척', sub: '월넛 원목 0~50cm · 일체형 / 황동 경첩 반접이식 / 스텐 자 매립형 · 닉네임 각인' },
+    { key: 'gear-acc', cat: 'gear', no: '05', title: '택티컬 키링 · 네임택 · 웨빙 스트랩', sub: '커스텀 각인·자수 & SUS304 스테인리스 하드웨어' },
+    { key: 'case', cat: 'case', no: '06', title: '케이스 · 명예의 전당 액자 · 방수 케이스', sub: '30~50 MASTER 5종 풀세트 · FGL 골드 명판 방수 하드 케이스' }
   ];
+
+  function cardSpace(baseId) {
+    return BASES[baseId].space || BASES[baseId].cat;
+  }
 
   function renderCardHtml(pair) {
     var baseId = pair[0], optKey = pair[1];
+    var base = BASES[baseId];
     var opt = getOpt(baseId, optKey);
     var tag = CARD_TAGS[baseId + '|' + optKey];
     var plain = cardTitlePlain(baseId, opt);
-    return '<button type="button" class="p-card" data-base="' + baseId + '" data-opt="' + optKey + '" aria-label="' + esc(plain + ' · ' + opt.sub + ' · ' + won(opt.price) + '원 상세 보기') + '">'
+    var dim = base.wide ? ' width="1200" height="675"' : ' width="1000" height="1000"';
+    return '<button type="button" class="p-card' + (base.wide ? ' wide' : '') + '" data-base="' + baseId + '" data-opt="' + optKey + '" aria-label="' + esc(plain + ' · ' + opt.sub + ' · ' + won(opt.price) + '원 상세 보기') + '">'
       + '<span class="p-media">'
       + (tag ? '<span class="p-tag">' + esc(tag) + '</span>' : '')
-      + '<img src="' + opt.img + '" alt="' + esc(plain) + ' 제품 이미지" width="1000" height="1000" loading="lazy">'
+      + '<img src="' + opt.img + '" alt="' + esc(plain) + ' 제품 이미지"' + dim + ' loading="lazy">'
       + '</span>'
       + '<span class="p-body">'
       + '<span class="p-name">' + cardTitleHtml(baseId, opt) + '</span>'
@@ -2067,11 +2307,13 @@
     });
     var html = spaces.map(function (sp) {
       var cards = CARD_ORDER.filter(function (pair) {
-        return BASES[pair[0]].cat === sp.cat;
+        return cardSpace(pair[0]) === sp.key;
       }).map(renderCardHtml).join('');
-      return '<section class="cat-space" aria-label="' + esc(sp.title) + '">'
+      if (!cards) return '';
+      return '<section class="cat-space' + (sp.bass ? ' cat-space-bass' : '') + '" aria-label="' + esc(sp.title) + '">'
         + '<div class="cat-space-head">'
-        + '<h3 class="cat-space-title"><span class="cat-space-no">' + sp.no + '</span>' + esc(sp.title) + '</h3>'
+        + '<h3 class="cat-space-title"><span class="cat-space-no">' + sp.no + '</span>' + esc(sp.title)
+        + (sp.line ? '<span class="cat-space-line' + (sp.bass ? ' bass' : '') + '">' + esc(sp.line) + '</span>' : '') + '</h3>'
         + '<p class="cat-space-sub">' + esc(sp.sub) + '</p>'
         + '</div>'
         + '<div class="product-grid">' + cards + '</div>'
@@ -2198,6 +2440,8 @@
     var imgEl = $('#pmImg');
     imgEl.src = current;
     imgEl.alt = base.name + ' ' + opt.label + ' 제품 이미지';
+    var mainBox = imgEl.closest('.pm-main');
+    if (mainBox) mainBox.classList.toggle('wide', !!base.wide);
 
     var thumbs = $('#pmThumbs');
     if (uniq.length > 1) {
